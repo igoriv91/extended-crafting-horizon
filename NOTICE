@@ -11,4 +11,7 @@ Taken from the originals: textures, block and item models, translations, recipes
 Horizon's formats differ (tools/import_assets.py makes the changes). No Java code is included, but this port was
 written after reading the original's MIT source, and follows its numbers, layouts and rules closely.
 
+Textures the original made by recolouring Minecraft's (ingots, nuggets, stars, metal blocks and casings, the handheld
+table's board) are not included: tools/art.py draws this port's own in their place, in the original's colours.
+
 The original author did not make this port and does not support it.

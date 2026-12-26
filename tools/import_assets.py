@@ -1,5 +1,7 @@
 """Rebuild data/ and assets/ from checkouts of Extended Crafting and Cucumber (both MIT, BlakeBr0).
 
+Textures the original made from Minecraft's are replaced by the drawings in art.py, which need Pillow.
+
 Usage: python -I tools/import_assets.py <ExtendedCrafting checkout> <Cucumber checkout>
 """
 import json
@@ -7,8 +9,11 @@ import pathlib
 import shutil
 import sys
 
-ID = "extendedcrafting"
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import art  # noqa: E402
+
+ID = "extendedcrafting"
 source = pathlib.Path(sys.argv[1]) / "src/main/resources"
 cucumber = pathlib.Path(sys.argv[2]) / "src/main/resources"
 DATA, ASSETS = ROOT / "data", ROOT / "assets"
@@ -37,6 +42,29 @@ sprites.mkdir(parents=True)
 for image in (mine / "textures/gui").glob("*.png"):
     shutil.copy(image, sprites / image.name)
 shutil.copy(cucumber / "assets/cucumber/textures/gui/widgets.png", sprites / "energy.png")
+
+# The original recoloured Minecraft's metals, stars and crafting table: here they are drawn anew.
+METALS = ["ender_ingot", "enhanced_ender_ingot", "redstone_ingot", "enhanced_redstone_ingot", "black_iron", "crystaltine",
+          "the_ultimate"]
+block_art, item_art = (ASSETS / ID / "textures" / kind for kind in ("block", "item"))
+shades = {metal: art.ramp(art.first(block_art / f"{metal}_block.png")) for metal in METALS}
+for name in ("advanced_table_top", "auto_table_side", "basic_table_top", "compressor_front", "compressor_top",
+             "crafting_core_side", "crafting_core_top", "elite_table_top", "table_side", "ultimate_table_top"):
+    art.replate(block_art / f"{name}.png", art.grey, shades["black_iron"])
+for path in [item_art / "black_iron_slate.png", *item_art.glob("*_catalyst.png"), *item_art.glob("*_component.png")]:
+    art.replate(path, art.grey, shades["black_iron"])
+for metal, kind in (("ender_ingot", "ender"), ("redstone_ingot", "flux")):
+    colours = set(art.first(block_art / f"{metal}_block.png").getdata())
+    for name in ("alternator_base_side", "alternator_base_top", "crafter_side"):
+        art.replate(block_art / f"{kind}_{name}.png", colours.__contains__, shades[metal])
+    art.replate(block_art / f"auto_{kind}_crafter_side.png", colours.__contains__, shades[metal])
+for metal in METALS:
+    art.panel(shades[metal]).save(block_art / f"{metal}_block.png")
+    art.reshape(item_art / f"{metal.removesuffix('_ingot')}_ingot.png", art.INGOT)
+    art.reshape(item_art / f"{metal.removesuffix('_ingot')}_nugget.png", art.NUGGET)
+for name in ("ender_star", "flux_star"):
+    art.reshape(item_art / f"{name}.png", art.STAR)
+art.board(item_art / "handheld_table.png")
 
 # Tint sources of this mod in place of Cucumber's.
 for path in (ASSETS / ID / "items").glob("*.json"):

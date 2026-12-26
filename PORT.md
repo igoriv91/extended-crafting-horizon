@@ -35,6 +35,7 @@ so none is marked `done`.
 | B16 | Recipe Maker writes the recipe in a grid; sneak and use to change its mode | author: MIT source, commit 6f3991e | `handheld.rs` | `rule:a_grid_becomes_a_pattern` | adapted |
 | B17 | Blocks, items, textures, recipes, tags and loot of the original | data: 29 blocks, 42 items, copied by `tools/import_assets.py` | `data/`, `assets/` |  | adapted |
 | B18 | CraftTweaker, Jade and guide book support | author: MIT source, commit 6f3991e | none |  | dropped |
+| B19 | Looks of the ingots, nuggets, stars, metal blocks, handheld table and machine casings | data: textures, which recolour Minecraft's and may not be published | `tools/art.py` |  | adapted |
 
 ## Libraries
 

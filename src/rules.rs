@@ -117,6 +117,13 @@ pub fn join(data: &[i32], at: usize) -> i32 {
     half(at) | half(at + 1) << 16
 }
 
+/// How far a floating item has turned, in degrees, and how high it bobs, in blocks, after `ticks`.
+pub fn hover(ticks: f64) -> (f32, f32) {
+    // The original counts time in steps of 800 ms, 16 ticks, and turns 40 degrees in each.
+    let steps = ticks / 16.0;
+    ((steps * 40.0 % 360.0) as f32, (steps.sin() * 0.065) as f32)
+}
+
 /// `size` pixels of a bar that is `now` of `full`.
 pub fn bar(now: i32, full: i32, size: i32) -> f32 {
     if now <= 0 || full <= 0 {
@@ -187,6 +194,14 @@ mod tests {
         shaped(n, &filled, size, &wanted, |cell, at| {
             wants[cell] == cells[at]
         })
+    }
+
+    #[test]
+    fn floating_items_turn_once_in_seven_seconds() {
+        assert_eq!(hover(0.0), (0.0, 0.0));
+        assert!((hover(20.0).0 - 50.0).abs() < 0.01);
+        assert!(hover(144.0).0.abs() < 0.01);
+        assert!((0..2_000).all(|tick| hover(f64::from(tick)).1.abs() <= 0.065));
     }
 
     #[test]

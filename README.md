@@ -30,11 +30,13 @@ the grid. Right-click the same recipe again to hide it.
 - B17: a frame drops itself when mined. The original has no loot table for it.
 - B1, B4, B6, B8, B11, B12, B14 (recipes, auto tables, Ender and Flux Crafters, compressor, floating items,
   singularities, handheld table): made to work as in the original, but not yet confirmed one by one in the game.
+- B19: the ingots, nuggets, stars, metal blocks, handheld table and the metal of the machines were drawn anew, because
+  the original's are recoloured Minecraft textures.
 - B18: no CraftTweaker, Jade or guide book (Patchouli) support.
 
 ## State
 
-0.1.0 is an early version, made with AI help (Claude). It was played for a short time in single player on Minecraft
+0.1.1 is an early version, made with AI help (Claude). It was played for a short time in single player on Minecraft
 26.4.1; not every machine was tried, and multiplayer was not. `PORT.md` lists what was checked and how. Please report
 problems in this repository's issues.
 
