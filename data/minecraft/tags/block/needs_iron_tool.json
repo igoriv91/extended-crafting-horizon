@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extendedcrafting:crystaltine_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:the_ultimate_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:nether_star_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ender_star_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:flux_star_block",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "targets": [
+    {
+      "menu": "extendedcrafting:basic_table",
+      "categories": [
+        "minecraft:crafting"
+      ]
+    }
+  ]
+}

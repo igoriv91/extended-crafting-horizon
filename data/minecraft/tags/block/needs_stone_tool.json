@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extendedcrafting:luminessence_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:black_iron_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:redstone_ingot_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:enhanced_redstone_ingot_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ender_ingot_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:enhanced_ender_ingot_block",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:frame",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:pedestal",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:crafting_core",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:basic_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:advanced_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:elite_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ultimate_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:basic_auto_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:advanced_auto_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:elite_auto_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ultimate_auto_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:compressor",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ender_alternator",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ender_crafter",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:auto_ender_crafter",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:flux_alternator",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:flux_crafter",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:auto_flux_crafter",
+      "required": false
+    }
+  ]
+}

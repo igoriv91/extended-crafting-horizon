@@ -1,0 +1,14 @@
+Extended Crafting for Horizon is a port of Extended Crafting 26.1.2-8.0.3 to Horizon.
+
+Original author: BlakeBr0 (credits in the original: SpitefulFox)
+Original project: https://github.com/BlakeBr0/ExtendedCrafting (branch 26.1, commit 6f3991e)
+Original licence: MIT, reproduced in LICENSE
+
+It also uses textures and behaviour of the original's library, Cucumber, by BlakeBr0:
+https://github.com/BlakeBr0/Cucumber (branch 26.1, commit 4f284ff), MIT, the same licence text.
+
+Taken from the originals: textures, block and item models, translations, recipes, tags and loot tables, changed where
+Horizon's formats differ (tools/import_assets.py makes the changes). No Java code is included, but this port was
+written after reading the original's MIT source, and follows its numbers, layouts and rules closely.
+
+The original author did not make this port and does not support it.
