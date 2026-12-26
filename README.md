@@ -36,7 +36,7 @@ the grid. Right-click the same recipe again to hide it.
 
 ## State
 
-0.1.1 is an early version, made with AI help (Claude). It was played for a short time in single player on Minecraft
+0.1.2 is an early version, made with AI help (Claude). It was played for a short time in single player on Minecraft
 26.4.1; not every machine was tried, and multiplayer was not. `PORT.md` lists what was checked and how. Please report
 problems in this repository's issues.
 

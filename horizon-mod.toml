@@ -1,6 +1,6 @@
 id = "extendedcrafting"
 name = "Extended Crafting"
-version = "0.1.1"
+version = "0.1.2"
 description = "Bigger crafting tables, machines that craft by themselves, combination crafting and singularities. A port of BlakeBr0's Extended Crafting."
 authors = ["BlakeBr0 (original mod)", "Igor (Horizon port)"]
 license = "MIT"
@@ -12,5 +12,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "73bfae56589f03ef05f0af6a00792160f2baa14395bdb024d7b618c33d37ed9f6470d9bac9ac11d9282a655bfaf03a3287f2c84ee9aeae6d0b63aba459b92ab2"
+sha512 = "243659be1511b57e7f3f57c76d6ef187684c3d4113be1f4e234ad0f6202b4d722925f8c34c831b2db9bbde9d83a6e0b5888b2843885543dc46d06232b71efb4f"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
