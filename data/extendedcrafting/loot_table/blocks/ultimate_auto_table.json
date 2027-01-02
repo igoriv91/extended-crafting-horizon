@@ -2,7 +2,6 @@
   "type": "minecraft:block",
   "pools": [
     {
-      "name": "extendedcrafting:ultimate_auto_table",
       "rolls": 1,
       "entries": [
         {
@@ -10,11 +9,9 @@
           "name": "extendedcrafting:ultimate_auto_table"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        }
-      ]
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
     }
   ]
 }

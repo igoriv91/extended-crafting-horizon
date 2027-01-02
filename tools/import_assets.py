@@ -214,6 +214,12 @@ def strip(node):
     node = {key: strip(known(value) if key == "functions" else value) for key, value in node.items()}
     if node.get("functions") == []:
         del node["functions"]
+    # Minecraft 26.4 reads one `condition` with a `type`; the older list is ignored and the block drops nothing.
+    conditions = node.pop("conditions", None)
+    if conditions:
+        node["condition"] = {"type": conditions[0]["condition"]}
+    if "rolls" in node:
+        node.pop("name", None)
     return node
 
 
